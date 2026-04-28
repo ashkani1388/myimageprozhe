@@ -1,0 +1,7 @@
+{
+  "name": "image-converter-tool",
+  "version": "1.0.0",
+  "description": "Free online image converter and compressor — JPG to PNG, WebP, compression",
+  "private": true,
+  "license": "MIT"
+}
